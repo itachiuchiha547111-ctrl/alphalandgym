@@ -1,0 +1,39 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#000;color:#fff;font:400 1.125rem/1.55 Archivo,Arial,sans-serif;overflow-x:hidden}
+h1,h2,.time{font-stretch:125%;font-weight:800;line-height:1.1}
+.note{background:#fff;color:#000;font-size:.875rem;font-weight:600;padding:6px 20px}
+.hero{position:relative;overflow:hidden;min-height:calc(100vh - 56px);min-height:calc(100svh - 56px);display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;padding:0 20px 90px}
+.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.45}
+.logo,.words{position:relative}
+.logo{width:calc(100% + 40px);height:110px;margin:0 -20px;background:#000;object-fit:none;object-position:-10px center}
+.words{width:100%}
+h1{font-size:clamp(1.6rem,7.4vw,5rem)}
+h1 span{display:block;width:max-content}
+.cap{font-size:1rem;margin-top:16px}
+.button{display:inline-block;background:#1F4BFF;color:#fff;font-weight:700;text-align:center;text-decoration:none;white-space:nowrap;padding:16px 24px;border-radius:4px}
+.desk{display:none;margin-top:20px}
+.sticky{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:20}
+a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.plate{display:none}
+.three .plate{display:block;height:100vh;height:100svh}
+canvas{display:block;width:100%;height:100%;pointer-events:none}
+.hours{overflow:hidden;padding:72px 20px;background:#fff;color:#000}
+h2{font-size:2.2rem;margin-bottom:12px}
+#status{display:inline-block;border:3px solid #000;font-weight:800;padding:6px 14px}
+h3{margin-top:36px}
+.time{font-size:clamp(3.5rem,18vw,13rem);white-space:nowrap}
+.time small{font-size:.3em}
+.r{text-align:right}
+.to{text-align:center}
+.strip{padding:20px}
+figure{margin-bottom:20px}
+figure img{display:block;width:100%;height:55vh;height:55svh;object-fit:cover}
+figcaption{font-size:1rem;padding-top:8px}
+.motion .strip{height:100vh;height:100svh;overflow:hidden;display:flex;align-items:center;padding:0}
+.motion .track{display:flex;gap:12px;padding:0 20px;width:max-content}
+.motion figure{width:86vw;max-width:900px;margin:0}
+.contact{padding:72px 20px 130px}
+.contact .big{display:block;font-size:clamp(1.15rem,5.6vw,1.8rem);padding:26px 8px;margin:12px 0 28px}
+address{font-style:normal;margin:16px 0;max-width:32ch}
+.contact p a{color:#fff;font-weight:700;display:inline-block;padding:8px 0}
+@media(min-width:760px){.sticky{display:none}.desk{display:inline-block}.hero,.hours,.contact{padding-left:8vw;padding-right:8vw}.logo{width:calc(100% + 16vw);margin:0 -8vw;object-position:calc(8vw - 30px) center}.contact .big{max-width:520px}}
